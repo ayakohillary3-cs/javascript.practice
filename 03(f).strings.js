@@ -1,0 +1,1 @@
+alert(`Total cost: ksh ${((1*5) + (1*3))}`);
